@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-30T09:50:24 IST" name="Sequential Suite - browsers sequential" finished-at="2025-10-30T09:51:54 IST" duration-ms="89954">
+    <groups>
+    </groups>
+    <test started-at="2025-10-30T09:50:24 IST" name="Chrome Tests" finished-at="2025-10-30T09:51:08 IST" duration-ms="44297">
+      <class name="com.example.tests.PlaceOrderTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.example.tests.PlaceOrderTest@335f5c69]" started-at="2025-10-30T09:50:41 IST" name="setup" finished-at="2025-10-30T09:50:43 IST" duration-ms="1433" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="placeOrder()[pri:0, instance:com.example.tests.PlaceOrderTest@335f5c69]" started-at="2025-10-30T09:50:43 IST" name="placeOrder" description="Place an order using Place Order modal, data-driven from users CSV" finished-at="2025-10-30T09:51:08 IST" duration-ms="25212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.PlaceOrderTest@335f5c69]" started-at="2025-10-30T09:51:08 IST" name="tearDown" finished-at="2025-10-30T09:51:08 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.tests.PlaceOrderTest -->
+      <class name="com.example.tests.AddToCartTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.example.tests.AddToCartTest@4b425577]" started-at="2025-10-30T09:50:24 IST" name="setup" finished-at="2025-10-30T09:50:27 IST" duration-ms="2799" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addProductsToCart()[pri:0, instance:com.example.tests.AddToCartTest@4b425577]" started-at="2025-10-30T09:50:27 IST" name="addProductsToCart" description="Add multiple products to cart and verify total (data-driven from CSV)" finished-at="2025-10-30T09:50:41 IST" duration-ms="13883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductsToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.AddToCartTest@4b425577]" started-at="2025-10-30T09:50:41 IST" name="tearDown" finished-at="2025-10-30T09:50:41 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.tests.AddToCartTest -->
+    </test> <!-- Chrome Tests -->
+    <test started-at="2025-10-30T09:51:08 IST" name="Edge Tests" finished-at="2025-10-30T09:51:54 IST" duration-ms="45596">
+      <class name="com.example.tests.PlaceOrderTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.example.tests.PlaceOrderTest@498a612d]" started-at="2025-10-30T09:51:26 IST" name="setup" finished-at="2025-10-30T09:51:28 IST" duration-ms="1928" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="placeOrder()[pri:0, instance:com.example.tests.PlaceOrderTest@498a612d]" started-at="2025-10-30T09:51:28 IST" name="placeOrder" description="Place an order using Place Order modal, data-driven from users CSV" finished-at="2025-10-30T09:51:54 IST" duration-ms="25571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.PlaceOrderTest@498a612d]" started-at="2025-10-30T09:51:54 IST" name="tearDown" finished-at="2025-10-30T09:51:54 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.tests.PlaceOrderTest -->
+      <class name="com.example.tests.AddToCartTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.example.tests.AddToCartTest@1b4872bc]" started-at="2025-10-30T09:51:08 IST" name="setup" finished-at="2025-10-30T09:51:10 IST" duration-ms="1914" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addProductsToCart()[pri:0, instance:com.example.tests.AddToCartTest@1b4872bc]" started-at="2025-10-30T09:51:10 IST" name="addProductsToCart" description="Add multiple products to cart and verify total (data-driven from CSV)" finished-at="2025-10-30T09:51:26 IST" duration-ms="15443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductsToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.AddToCartTest@1b4872bc]" started-at="2025-10-30T09:51:26 IST" name="tearDown" finished-at="2025-10-30T09:51:26 IST" duration-ms="372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.tests.AddToCartTest -->
+    </test> <!-- Edge Tests -->
+  </suite> <!-- Sequential Suite - browsers sequential -->
+</testng-results>
